@@ -1,0 +1,16 @@
+.vs/
+.vscode/
+bin/
+bin-int/
+Debug/
+Release/
+x64/
+*.vcxproj.user
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.log
+imgui.ini
+OpenGL_Info.txt
